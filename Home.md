@@ -12,10 +12,10 @@
   - [로그인](https://github.com/delivery-project/server/wiki/로그인)
   - [회원가입](https://github.com/delivery-project/server/wiki/회원가입)
 - **유저**
-  - [찜한가게](https://github.com/yamyamgoods/YamYam-Server/wiki/나의-찜한-모든-굿즈)
-  - [회원정보조회](https://github.com/yamyamgoods/YamYam-Server/wiki/찜한-굿즈의-견적-정보)
-  - [회원정보수정](https://github.com/yamyamgoods/YamYam-Server/wiki/나의-찜한-굿즈-찜해제)
-  - [회원탈퇴](https://github.com/yamyamgoods/YamYam-Server/wiki/유저-회원탈퇴)
+  - [회원정보조회](https://github.com/delivery-project/server/wiki/회원정보조회)
+  - [회원정보수정](https://github.com/delivery-project/server/wiki/회원정보수정)
+  - [회원탈퇴](https://github.com/delivery-project/server/wiki/회원탈퇴)
+  - [찜한가게](https://github.com/delivery-project/server/wiki/찜한가게)
 - **스토어**
   - [메뉴조회](https://github.com/yamyamgoods/YamYam-Server/wiki/업체-랭킹)
   - [메뉴상세조회(옵션)](https://github.com/yamyamgoods/YamYam-Server/wiki/단골-업체)
